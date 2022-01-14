@@ -7,7 +7,7 @@ On Flixbloom ® you will be able to find many similar items related to kitchen, 
 
 Flixbloom is an emerging Indian retail brand, which was established in the early days of February 2019, by this we have kept many industries involved and are constantly moving forward and today we have included many important things in it, including kitchen, furniture, footwear, Clothes have been added to it. It is also available at many retail stores which are targeted to expand even further. You can also buy our products through the eCommerce shopping platform . Flixbloom is a registered Indian brand on which the trust of the people is steadily increasing.
 
-[Flixbloom Logo](https://vector.png-logo.com/wp-content/files/rv/377973/svg/377973.svg)
+![Flixbloom Logo](https://vector.png-logo.com/wp-content/files/rv/377973/svg/377973.svg)
 
 Our Motto
 
